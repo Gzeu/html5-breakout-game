@@ -44,7 +44,7 @@
     "node": ">=18.0.0"
   },
   "dependencies": {
-    "groq-sdk": "^0.4.0"
+    "groq-sdk": "^1.6.0"
   },
   "devDependencies": {
     "@vercel/node": "^3.0.0",
